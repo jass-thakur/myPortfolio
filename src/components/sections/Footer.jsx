@@ -17,25 +17,25 @@ const Footer = () => {
     {
       name: "GitHub",
       icon: FiGithub,
-      url: "https://github.com",
-      color: "hover:text-gray-400",
+      url: "https://github.com/jass-thakur",
+      color: "hover:text-slate-400",
     },
     {
       name: "LinkedIn",
       icon: FiLinkedin,
-      url: "https://linkedin.com",
-      color: "hover:text-blue-400",
+      url: "https://www.linkedin.com/in/jayeshthakur27/",
+      color: "hover:text-yellow-500",
     },
     {
       name: "Twitter",
       icon: FiTwitter,
       url: "https://twitter.com",
-      color: "hover:text-sky-400",
+      color: "hover:text-yellow-500",
     },
     {
       name: "Email",
       icon: Mail,
-      url: "mailto:vipintomar2507@gmail.com",
+      url: "mailto:jayeshthakur75666@gmail.com",
       color: "hover:text-green-400",
     },
   ];
@@ -48,8 +48,8 @@ const Footer = () => {
       <motion.div
         className={`h-px bg-gradient-to-r ${
           isDarkMode
-            ? "from-transparent via-blue-500 to-transparent"
-            : "from-transparent via-blue-600 to-transparent"
+            ? "from-transparent via-yellow-500 to-transparent"
+            : "from-transparent via-yellow-600 to-transparent"
         }`}
         initial={{ width: "0%", opacity: 0 }}
         animate={isInView ? { width: "100%", opacity: 1 } : {}}
@@ -58,8 +58,8 @@ const Footer = () => {
       <motion.div
         className={`absolute top-0 h-px w-32 bg-gradient-to-r ${
           isDarkMode
-            ? "from-blue-400 via-purple-500 to-blue-400"
-            : "from-blue-500 via-purple-600 to-blue-500"
+            ? "from-yellow-400 via-yellow-500 to-yellow-400"
+            : "from-yellow-500 via-yellow-600 to-yellow-500"
         } blur-sm`}
         animate={{
           x: ["-50%", "calc(100vw + 50%)"],
@@ -81,7 +81,7 @@ const Footer = () => {
     <footer
       ref={footerRef}
       className={`relative ${
-        isDarkMode ? "bg-gray-900 text-white" : "bg-white text-gray-900"
+        isDarkMode ? "bg-slate-900 text-white" : "bg-white text-slate-900"
       } overflow-hidden`}
     >
       {/*Animated Wave/Gradient Line */}
@@ -94,7 +94,7 @@ const Footer = () => {
       >
         <div
           className={`absolute bottom-10 left-1/4 w-64 h-64 rounded-full blur-3xl opacity-3 ${
-            isDarkMode ? "bg-blue-500" : "bg-blue-400"
+            isDarkMode ? "bg-yellow-500" : "bg-yellow-400"
           }`}
         />
         <div
@@ -126,16 +126,16 @@ const Footer = () => {
                     repeat: Infinity,
                     ease: "linear",
                   }}
-                  className="text-blue-500"
+                  className="text-yellow-500"
                 >
                   <Code2 size={20} />
                 </motion.div>
-                <span>Vipin Tomar</span>
+                <span>Jayesh Thakur</span>
               </motion.div>
               <motion.p
                 variants={itemVariants}
                 className={`text-sm ${
-                  isDarkMode ? "text-gray-400" : "text-gray-600"
+                  isDarkMode ? "text-slate-400" : "text-slate-600"
                 } max-w-md mx-auto`}
               >
                 Crafting digital experiences with passion, precision, and a
@@ -156,8 +156,8 @@ const Footer = () => {
                   rel="noopener noreferrer"
                   className={`p-3 rounded-full transition-all duration-300 ${
                     isDarkMode
-                      ? "bg-gray-800/50 hover:bg-gray-700/50"
-                      : "bg-gray-100/50 hover:bg-gray-200/50"
+                      ? "bg-slate-800/50 hover:bg-slate-700/50 hover:shadow-lg hover:shadow-yellow-500/20"
+                      : "bg-slate-100/50 hover:bg-slate-200/50 hover:shadow-lg hover:shadow-yellow-500/20"
                   } ${social.color} backdrop-blur-sm`}
                   whileHover={{
                     scale: 1.1,
@@ -185,7 +185,7 @@ const Footer = () => {
             >
               <div
                 className={`h-px w-16 ${
-                  isDarkMode ? "bg-gray-700" : "bg-gray-300"
+                  isDarkMode ? "bg-slate-700" : "bg-slate-300"
                 }`}
               />
               <motion.div
@@ -197,7 +197,7 @@ const Footer = () => {
               </motion.div>
               <div
                 className={`h-px w-16 ${
-                  isDarkMode ? "bg-gray-700" : "bg-gray-300"
+                  isDarkMode ? "bg-slate-700" : "bg-slate-300"
                 }`}
               />
             </motion.div>
@@ -205,14 +205,14 @@ const Footer = () => {
             <motion.div variants={itemVariants} className="space-y-2">
               <p
                 className={`text-sm ${
-                  isDarkMode ? "dark-gray-500" : "text-gray-600"
+                  isDarkMode ? "text-slate-500" : "text-slate-600"
                 }`}
               >
-                © {new Date().getFullYear()} Vipin Tomar. All rights reserved.
+                © {new Date().getFullYear()} Jayesh Thakur. All rights reserved.
               </p>
               <p
                 className={`text-xs ${
-                  isDarkMode ? "text-gray-600" : "text-gray-500"
+                  isDarkMode ? "text-slate-600" : "text-slate-500"
                 }`}
               >
                 Built with React & Framer Motion - Designed with care
@@ -225,17 +225,17 @@ const Footer = () => {
                 onClick={scrollToTop}
                 className={`inline-flex items-center space-x-2 px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
                   isDarkMode
-                    ? "bg-gray-800/50 hover:bg-gray-700/50 text-gray-400 hover:text-white"
-                    : "bg-gray-100/50 hover:bg-gray-200/50 text-gray-600 hover:text-gray-900"
+                    ? "bg-slate-800/50 hover:bg-slate-700/50 text-slate-400 hover:text-yellow-500"
+                    : "bg-slate-100/50 hover:bg-slate-200/50 text-slate-600 hover:text-yellow-600"
                 } backdrop-blur-sm border ${
-                  isDarkMode ? "border-gray-700" : "border-gray-300"
+                  isDarkMode ? "border-slate-700 hover:border-yellow-500/30" : "border-slate-300 hover:border-yellow-500/30"
                 }`}
                 whileHover={{
                   y: -2,
                   scale: 1.05,
                   boxShadow: isDarkMode
-                    ? "0 10px 25px rgba(59,130,246,0.15)"
-                    : "0 10px 25px rgba(59,130,246,0.1)",
+                    ? "0 10px 25px rgba(234,179,8,0.2)"
+                    : "0 10px 25px rgba(234,179,8,0.15)",
                 }}
                 whileTap={{ scale: 0.95 }}
               >

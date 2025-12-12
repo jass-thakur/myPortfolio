@@ -17,26 +17,27 @@ const Navbar = () => {
   return (
     <motion.nav
       style={{ opacity: 1 }}
-      className={`fixed top-0 w-full z-50 px-6 py-4 ${
-        isDarkMode ? "bg-gray-950/80" : "bg-gray-50/80"
-      } backdrop-blur-md border-b ${
-        isDarkMode ? "border-gray-800" : "border-gray-200"
-      }`}
+      className={`fixed top-0 w-full z-50 px-6 py-4 transition-all duration-300 ${
+        isDarkMode ? "bg-slate-950/90" : "bg-slate-50/90"
+      } backdrop-blur-lg border-b ${
+        isDarkMode ? "border-slate-800/50" : "border-slate-200/50"
+      } shadow-sm`}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <motion.div
           whileHover={{ scale: 1.05 }}
           className="flex items-center space-x-2"
         >
-          <Code2 size={24} className="text-blue-500" />{" "}
-         <span className={`text-lg ml-1 font-semibold ${
-  isDarkMode
-    ? "text-gray-100"  // light text for dark background
-    : "text-gray-900"  // dark text for light background
-}`}>
-  Vipin Tomar
-</span>
-
+          <Code2 size={24} className="text-yellow-500" />{" "}
+          <span
+            className={`text-lg ml-1 font-semibold ${
+              isDarkMode
+                ? "text-slate-100" // light text for dark background
+                : "text-slate-900" // dark text for light background
+            }`}
+          >
+            Jayesh Thakur
+          </span>
         </motion.div>
         {/* Desktop Navigation */}
         <div className="hidden md:flex items-center space-x-8">
@@ -46,10 +47,10 @@ const Navbar = () => {
                 key={item}
                 whileHover={{ y: -2 }}
                 onClick={() => scrollToSection(item.toLowerCase())}
-                className={`text-sm uppercase tracking-wider transition-colors ${
+                className={`text-sm uppercase tracking-wider transition-all duration-300 relative ${
                   isDarkMode
-                    ? "text-gray-400 hover:text-white"
-                    : "text-gray-600 hover:text-gray-900"
+                    ? "text-slate-400 hover:text-yellow-500"
+                    : "text-slate-600 hover:text-yellow-600"
                 }`}
               >
                 {item}
@@ -62,8 +63,8 @@ const Navbar = () => {
             onClick={() => toggleDarkMode(isDarkMode ? "light" : "dark")}
             className={`p-2 rounded-full transition-colors ${
               isDarkMode
-                ? "text-gray-400 hover:text-white hover:bg-gray-800"
-                : "text-gray-600 hover:text-gray-900 hover:bg-gray-200"
+                ? "text-slate-400 hover:text-white hover:bg-slate-800"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-200"
             }`}
           >
             {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}
@@ -77,8 +78,8 @@ const Navbar = () => {
             onClick={() => toggleDarkMode(isDarkMode ? "light" : "dark")}
             className={`p-2 rounded-full transition-colors ${
               isDarkMode
-                ? "text-gray-400 hover:text-white hover:bg-gray-800"
-                : "text-gray-600 hover:text-gray-900 hover:bg-gray-200"
+                ? "text-slate-400 hover:text-white hover:bg-slate-800"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-200"
             }`}
           >
             {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}
@@ -89,8 +90,8 @@ const Navbar = () => {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className={`p-2 rounded-full transition-colors ${
               isDarkMode
-                ? "text-gray-400 hover:text-white hover:bg-gray-800"
-                : "text-gray-600 hover:text-gray-900 hover:bg-gray-200"
+                ? "text-slate-400 hover:text-white hover:bg-slate-800"
+                : "text-slate-600 hover:text-slate-900 hover:bg-slate-200"
             }`}
           >
             {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -105,23 +106,25 @@ const Navbar = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             className={`md:hidden mt-4 p-4 rounded-lg  ${
-              isDarkMode ? "bg-gray-900" : "bg-white"
-            } border ${isDarkMode ? "border-gray-800" : "border-gray-200"}`}
+              isDarkMode ? "bg-slate-900" : "bg-white"
+            } border ${isDarkMode ? "border-slate-800" : "border-slate-200"}`}
           >
-            {["Home", "Skills", "Work", "Achievements", "About", "Contact"].map((item) => (
-              <motion.button
-                key={item}
-                whileHover={{ x: 5 }}
-                onClick={() => scrollToSection(item.toLowerCase())}
-                className={`block w-full text-left py-2 text-sm uppercase tracking-wider transition-colors ${
-                  isDarkMode
-                    ? "text-gray-400 hover:text-white"
-                    : "text-gray-600 hover:text-gray-900"
-                }`}
-              >
-                {item}
-              </motion.button>
-            ))}
+            {["Home", "Skills", "Work", "Achievements", "About", "Contact"].map(
+              (item) => (
+                <motion.button
+                  key={item}
+                  whileHover={{ x: 5 }}
+                  onClick={() => scrollToSection(item.toLowerCase())}
+                  className={`block w-full text-left py-2 text-sm uppercase tracking-wider transition-colors ${
+                    isDarkMode
+                      ? "text-slate-400 hover:text-white"
+                      : "text-slate-600 hover:text-slate-900"
+                  }`}
+                >
+                  {item}
+                </motion.button>
+              )
+            )}
           </motion.div>
         )}
       </AnimatePresence>

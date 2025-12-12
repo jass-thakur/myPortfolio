@@ -23,15 +23,15 @@ const SuccessModel = ({
             transition={{type:"spring",duration:0.5}}
             className={`relative p-8 rounded-2xl border max-w-sm w-full text-center ${
                 isDarkMode
-                ?"bg-gray-800 border-gray-700"
-                :"bg-white border-gray=200"
+                ?"bg-slate-800 border-slate-700"
+                :"bg-white border-slate-200"
             }`}
             onClick={(e)=>e.stopPropagation()}
             >
                 <button
                 onClick={()=> setShowSuccess(false)}
                 className={`absolute top-4 right-4 p-1 rounded-full transition-colors ${
-                    isDarkMode?"hover:bg-gray-700":"hover:bg-gray-100"
+                    isDarkMode?"hover:bg-slate-700":"hover:bg-slate-100"
                 }`}
                 >
                     <X size={18}/>
@@ -58,7 +58,7 @@ const SuccessModel = ({
                 animate={{opacity:1,y:0}}
                 transition={{delay:0.4}}
                 className={`${
-                    isDarkMode ?"text-gray-400":"text-gray-600"
+                    isDarkMode ?"text-slate-400":"text-slate-600"
                 } mb-6`}
                 >
                     Thank you for reaching out! I'll get back to you written 24 hours.

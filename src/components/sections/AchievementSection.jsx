@@ -57,7 +57,7 @@ const AchievementSection = () => {
       case "Competition":
         return "text-green-500";
       case "Certification":
-        return "text-blue-500";
+        return "text-yellow-500";
       case "Community":
         return "text-purple-500";
       case "Speaking":
@@ -65,7 +65,7 @@ const AchievementSection = () => {
       case "Leadership":
         return "text-orange-500";
       default:
-        return "text-gray-500";
+        return "text-slate-500";
     }
   };
 
@@ -74,7 +74,7 @@ const AchievementSection = () => {
       id="achievements"
       ref={sectionRef}
       className={`py-24 px-6 ${
-        isDarkMode ? "bg-gray-900 text-white" : "bg-white text-gray-900"
+        isDarkMode ? "bg-slate-900 text-white" : "bg-white text-slate-900"
       } relative overflow-hidden transition-all duration-500`}
     >
       {/* Background Elements */}
@@ -102,7 +102,7 @@ const AchievementSection = () => {
           <motion.div
             variants={itemVariants}
             className={`text-sm uppercase tracking-widest ${
-              isDarkMode ? "text-gray-500" : "text-gray-600"
+              isDarkMode ? "text-slate-500" : "text-slate-600"
             } mb-4`}
           >
             Recognition & Awards
@@ -117,7 +117,7 @@ const AchievementSection = () => {
           <motion.p
             variants={itemVariants}
             className={`text-lg ${
-              isDarkMode ? "text-gray-400" : "text-gray-600"
+              isDarkMode ? "text-slate-400" : "text-slate-600"
             } max-w-2xl mx-auto font-light`}
           >
             A testament to dedication, innovation, and continuous growth in the
@@ -161,9 +161,9 @@ const AchievementSection = () => {
                     onMouseLeave={() => setHoveredCardId(null)}
                     className={`flex-shrink-0 w-80 ${
                       isDarkMode
-                        ? "bg-gray-800/50 border-gray-700 hover:bg-gray-700/70"
-                        : "bg-gray-50 border-gray-200 hover:bg-gray-100"
-                    } rounded-xl border p-6 transition-all duration-500 hover:scale-105 hover:shadow-lg ${
+                        ? "bg-slate-800/50 border-slate-700 hover:bg-slate-700/70 hover:border-yellow-500/30"
+                        : "bg-slate-50 border-slate-200 hover:bg-slate-100 hover:border-yellow-500/30"
+                    } rounded-xl border p-6 transition-all duration-500 hover:scale-105 hover:shadow-xl hover:shadow-yellow-500/10 ${
                       hoveredCardId && !isCardHovered
                         ? "blur-sm opacity-60"
                         : ""
@@ -197,7 +197,7 @@ const AchievementSection = () => {
                     <div className="flex items-center gap-3 mb-3">
                       <div
                         className={`p-2 rounded-full ${
-                          isDarkMode ? "bg-gray-700" : "bg-gray-100"
+                          isDarkMode ? "bg-slate-700" : "bg-slate-100"
                         }`}
                       >
                         <IconComponent
@@ -209,8 +209,8 @@ const AchievementSection = () => {
                       <span
                         className={`text-sm px-2 py-1 rounded-full ${
                           isDarkMode
-                            ? "bg-gray-700 text-gray-300"
-                            : "bg-gray-200 text-gray-700"
+                            ? "bg-slate-700 text-slate-300"
+                            : "bg-slate-200 text-slate-700"
                         }`}
                       >
                         {achievement.year}
@@ -222,7 +222,7 @@ const AchievementSection = () => {
                     </h3>
                     <p
                       className={`text-sm ${
-                        isDarkMode ? "text-gray-400" : "text-gray-600"
+                        isDarkMode ? "text-slate-400" : "text-slate-600"
                       } leading-relaxed mb-3 line-clamp-3`}
                     >
                       {achievement.description}
@@ -256,7 +256,7 @@ const AchievementSection = () => {
             </h3>
             <p
               className={`text-lg ${
-                isDarkMode ? "text-gray-400" : "text-gray-600"
+                isDarkMode ? "text-slate-400" : "text-slate-600"
               } max-w-2xl mx-auto font-light`}
             >
               Badges earned from various competitive programming and coding
@@ -277,11 +277,11 @@ const AchievementSection = () => {
                 className={`px-6 py-2 rounded-full border-2 transition-all duration-300 hover:scale-105 ${
                   selectedPlatform === platform
                     ? isDarkMode
-                      ? "border-yellow-500 text-yellow-500 bg-yellow-500/10"
-                      : "border-yellow-500 text-yellow-500 bg-yellow-500/10"
+                      ? "border-yellow-500 text-yellow-500 bg-yellow-500/10 shadow-lg shadow-yellow-500/20"
+                      : "border-yellow-500 text-yellow-500 bg-yellow-500/10 shadow-lg shadow-yellow-500/20"
                     : isDarkMode
-                    ? "border-gray-600 text-gray-400 hover:border-yellow-500 hover:text-yellow-500"
-                    : "border-gray-300 text-gray-600 hover:border-yellow-500 hover:text-yellow-500"
+                    ? "border-slate-600 text-slate-400 hover:border-yellow-500 hover:text-yellow-500 hover:bg-yellow-500/5"
+                    : "border-slate-300 text-slate-600 hover:border-yellow-500 hover:text-yellow-500 hover:bg-yellow-500/5"
                 }`}
               >
                 {platform.charAt(0).toUpperCase() + platform.slice(1)}
@@ -299,8 +299,8 @@ const AchievementSection = () => {
               whileTap={{ scale: 0.95 }}
               className={`inline-flex items-center gap-2 px-6 py-3 rounded-full border-2 transition-all duration-300 ${
                 isDarkMode
-                  ? "border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-white"
-                  : "border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-white"
+                  ? "border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-white hover:shadow-lg hover:shadow-yellow-500/30"
+                  : "border-yellow-500 text-yellow-500 hover:bg-yellow-500 hover:text-white hover:shadow-lg hover:shadow-yellow-500/30"
               }`}
             >
               <span>
@@ -338,7 +338,7 @@ const AchievementSection = () => {
                   key={badge.id}
                   variants={itemVariants}
                   className={`text-center group cursor-pointer ${
-                    isDarkMode ? "text-white" : "text-gray-900"
+                    isDarkMode ? "text-white" : "text-slate-900"
                   }`}
                   whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.3 }}
@@ -346,8 +346,8 @@ const AchievementSection = () => {
                   <div
                     className={`p-4 rounded-xl border-2 transition-all duration-300 ${
                       isDarkMode
-                        ? "bg-gray-800/50 border-gray-700 group-hover:border-yellow-500 group-hover:bg-gray-700/70"
-                        : "bg-gray-50 border-gray-200 group-hover:border-yellow-500 group-hover:bg-gray-100"
+                        ? "bg-slate-800/50 border-slate-700 group-hover:border-yellow-500 group-hover:bg-slate-700/70 group-hover:shadow-lg group-hover:shadow-yellow-500/20"
+                        : "bg-slate-50 border-slate-200 group-hover:border-yellow-500 group-hover:bg-slate-100 group-hover:shadow-lg group-hover:shadow-yellow-500/20"
                     }`}
                   >
                     <img
@@ -360,7 +360,7 @@ const AchievementSection = () => {
                     </h4>
                     <p
                       className={`text-xs ${
-                        isDarkMode ? "text-gray-400" : "text-gray-600"
+                        isDarkMode ? "text-slate-400" : "text-slate-600"
                       } line-clamp-2`}
                     >
                       {badge.description}
@@ -368,8 +368,8 @@ const AchievementSection = () => {
                     <span
                       className={`inline-block mt-2 text-xs px-2 py-1 rounded-full ${
                         isDarkMode
-                          ? "bg-gray-700 text-gray-300"
-                          : "bg-gray-200 text-gray-700"
+                          ? "bg-slate-700 text-slate-300"
+                          : "bg-slate-200 text-slate-700"
                       }`}
                     >
                       {badge.year}

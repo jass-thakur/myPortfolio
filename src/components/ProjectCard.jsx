@@ -27,8 +27,8 @@ ease:"easeOut",
     <div
     className={`rounded-2xl overflow-hidden border transition-all duration-500 ${
         isDarkMode
-        ? "bg-gray-900/50 border-gray-800 hover:border-gray-700 hover:shadow-2xl hover:shadow-blue-500/10"
-        :"bg-white/80 border-gray-200 hover:border-gray-300 hover:shadow-2xl hover:shadow-blue-500/10"
+        ? "bg-slate-900/50 border-slate-800 hover:border-yellow-500/30 hover:shadow-2xl hover:shadow-yellow-500/20 hover:-translate-y-1"
+        :"bg-white/80 border-slate-200 hover:border-yellow-500/30 hover:shadow-2xl hover:shadow-yellow-500/20 hover:-translate-y-1"
 
     } backdrop-blur-sm`}
     >
@@ -43,7 +43,7 @@ ease:"easeOut",
             {/*Featured Badge */}
             {project.featured && (
                 <div className="absolute top-4 left-4">
-                    <span className="bg-blue-500 text-white text-xs px-3 py-1 rounded-full font-medium">
+                    <span className="bg-yellow-500 text-white text-xs px-3 py-1 rounded-full font-medium">
                         Featured
                     </span>
                 </div>
@@ -53,8 +53,8 @@ ease:"easeOut",
                 <span
                 className={`text-xs px-3 py-1 rounded-full font-medium ${
                     isDarkMode
-                    ? "bg-gray-800/80 text-gray-300"
-                    : "bg-white/80 text-gray-700"
+                    ? "bg-slate-800/80 text-slate-300"
+                    : "bg-white/80 text-slate-700"
                 } backdrop-blur-sm`}
                 >
                     {project.category}
@@ -73,7 +73,7 @@ ease:"easeOut",
                 initial={{y:20, opacity:0.5}}
                 whileHover={{y:0,opacity:1, scale:1.05}}
                 transition={{duration:0.3,delay:0.1}}
-                className="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-colors"
+                className="bg-yellow-500 hover:bg-yellow-600 text-white px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-all duration-300 shadow-lg shadow-yellow-500/30 hover:shadow-xl hover:shadow-yellow-500/50"
                 >
                     <ExternalLink size={16}/>
                     <span>Live Demo</span>
@@ -83,7 +83,7 @@ ease:"easeOut",
                 initial={{y:20,opacity:0.5}}
                 whileHover={{y:0,opacity:1, scale:1.05}}
                 transition={{duration:0.3,delay:0.2}}
-                className={`border-2 border-white text-white hover:bg-white hover:text-gray-900 px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-all `}
+                className={`border-2 border-white text-white hover:bg-white hover:text-slate-900 px-4 py-2 rounded-full flex items-center space-x-2 text-sm font-medium transition-all `}
                 >
                     <FiGithub size={16}/>
                     <span>GitHub</span>
@@ -93,12 +93,12 @@ ease:"easeOut",
 
         {/*Project Content */}
         <div className="p-6">
-            <h3 className="text-xl font-medium mb-3 group-hover:text-blue-500 transition-colors">
+            <h3 className="text-xl font-medium mb-3 group-hover:text-yellow-500 transition-colors">
                 {project.title}
             </h3>
             <p
             className={`text-sm leading-relaxed mb-4 ${
-                isDarkMode ?"text-gray-400":"text-gray-600"
+                isDarkMode ?"text-slate-400":"text-slate-600"
             }`}
             >
                 {project.description}
@@ -110,8 +110,8 @@ ease:"easeOut",
                     key={tagIndex}
                     className={`text-xs px-3 py-1 rounded-full ${
                         isDarkMode
-                        ?"bg-gray-800 text-gray-300"
-                        :"bg-gray-100 text-gray-700"
+                        ?"bg-slate-800 text-slate-300"
+                        :"bg-slate-100 text-slate-700"
                     }`}
 >
     {tag}

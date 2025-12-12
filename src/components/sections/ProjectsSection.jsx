@@ -27,7 +27,7 @@ const isInView = useInView(sectionRef, {once: true ,margin:"-100px"});
   id="work"
   ref={sectionRef}
   className={`py-24 px-6 ${
-    isDarkMode?"bg-gray-950 text-white":"bg-gray-50 text-gray-900"
+    isDarkMode?"bg-slate-950 text-white":"bg-slate-50 text-slate-900"
 
   } relative overflow-hidden`}
   >
@@ -35,7 +35,7 @@ const isInView = useInView(sectionRef, {once: true ,margin:"-100px"});
   <div className="absolute inset-0 overflow-hidden">
     <div
     className={`absolute top-20 left-1/4 w-96 h-96 rounded-full blur-3xl opacity-5 ${
-        isDarkMode?"bg-blue-500":"bg-blue-400"
+        isDarkMode?"bg-yellow-500":"bg-yellow-400"
     }`}
     />
     <div
@@ -57,7 +57,7 @@ const isInView = useInView(sectionRef, {once: true ,margin:"-100px"});
         <motion.div
         variants={itemVariants}
         className={`text-sm uppercase tracking-widest ${
-            isDarkMode? "text-gray-500":"text-gray-600"
+            isDarkMode? "text-slate-500":"text-slate-600"
         } mb-4`}
         >
             Featured Work
@@ -67,12 +67,12 @@ const isInView = useInView(sectionRef, {once: true ,margin:"-100px"});
         className="text-3xl md:text-5xl font-light mb-6"
         >
             Recent
-            <span className="text-blue-500 font-medium"> Projects</span>
+            <span className="text-yellow-500 font-medium"> Projects</span>
         </motion.h2>
         <motion.p
         variants={itemVariants}
         className={`text-lg ${
-            isDarkMode?"text-gray-400":"text-gray-600"
+            isDarkMode?"text-slate-400":"text-slate-600"
         } max-w-2xl mx-auto font-light`}
         >
             A collection of projects that showcase my expertise in building
